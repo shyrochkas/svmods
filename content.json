@@ -1,0 +1,73 @@
+// Config Schema & Includes 
+{
+  "Format": "2.0.0",
+  // Config 
+  "ConfigSchema": {
+    // Pet Name
+    "Player Pet Name": {
+      "Default": "Babe",
+      "AllowBlank": false,
+      "AllowMultiple": true,
+      "Section": "Pet Name",
+      "Description": "Sets the player's desired pet name."
+    },
+    // praise kink shit
+    "Good...": {
+      "Default": "Farmer",
+      "AllowBlank": false,
+      "AllowMultiple": true,
+      "Section": "Pet Name",
+      "Description": "I'm SORRY I can't help but put in praise kinks throughout my writing. Would typically be \"Boy\", \"Girl\", etc."
+    },
+    "Descriptive Word": {
+      "Default": "Cute",
+      "AllowBlank": false,
+      "AllowMultiple": true,
+      "Section": "Pet Name",
+      "Description": "Would typically be \"Pretty\", \"Cute\", \"Handsome\", etc."
+    },
+    // smut
+    "What's under your shirt?": {
+      "AllowValues": "Bra, Binder, Nothing",
+      "Default": "Nothing",
+      "Section": "Events",
+      "Description": "Switch between each option to toggle what's mentioned as he's ripping off your clothes."
+    }
+  },
+  // Dynamic Tokens
+  "DynamicTokens": [
+    {
+      "Name": "PetName",
+      "Value": "{{Player Pet Name}}"
+    },
+    {
+      "Name": "LPetName",
+      "Value": "{{Lowercase: {{Player Pet Name}}}}"
+    },
+    {
+      "Name": "GoodName",
+      "Value": "{{Good...}}"
+    },
+    {
+      "Name": "LGoodName",
+      "Value": "{{Lowercase: {{Good...}}}}"
+    },
+    {
+      "Name": "Descript",
+      "Value": "{{Descriptive Word}}"
+    },
+    {
+      "Name": "LDescript",
+      "Value": "{{Lowercase: {{Descriptive Word}}}}"
+    }
+  ],
+  // Include files
+  "Changes": [
+    // PATREON EVENTS
+    {
+      "LogName": "Seb's Smutty 9 Heart Rewrite",
+      "Action": "Include",
+      "FromFile": "smut/seb9heartsex.json"
+    }
+  ]
+}

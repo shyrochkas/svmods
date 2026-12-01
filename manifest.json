@@ -1,0 +1,16 @@
+{
+    "Name": "(CP) AD Smut - Seb",
+    "Author": "loshionbottle",
+    "Description": "Damn... it REALLY smells like horny in here...",
+    "Version": "1.0.1",
+    "UniqueID": "loshionbottle.afterdarksebsmut",
+    "ContentPackFor": {
+        "UniqueID": "Pathoschild.ContentPatcher"
+    },
+    "Dependencies": [
+      {
+        "UniqueID": "caterbottle.sebafterdark",
+        "IsRequired": true
+      }
+    ]
+}
